@@ -1,0 +1,7 @@
+numpy>=2.0
+scipy>=1.14
+opencv-contrib-python-headless>=4.10
+matplotlib>=3.9
+pillow>=10
+PyYAML>=6
+pytest>=8

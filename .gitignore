@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.pio/
+.platformio/
+.venv/
+venv/
+.idea/
+.vscode/
+*.log
+*.tmp
+
+# Generated/huge test assets; sample assets and scripts are tracked.
+data/synthetic/*.npy
+data/calibration/*.npy
+results/*.npy
+
+# Local secrets and personal application material
+.env
+application/private/

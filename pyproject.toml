@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aitalign"
+version = "0.1.0"
+description = "Portable optical metrology and alignment for small-satellite AIT"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy",
+  "scipy",
+  "opencv-contrib-python-headless",
+  "matplotlib",
+  "pillow",
+  "PyYAML",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["software/tests"]
+pythonpath = ["software"]
+addopts = "-q"
+
+[tool.setuptools.packages.find]
+where = ["software"]

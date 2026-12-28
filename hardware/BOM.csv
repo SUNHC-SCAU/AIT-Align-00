@@ -1,0 +1,24 @@
+category,item,qty,spec_or_example,purpose,est_unit_rmb,est_total_rmb,notes
+compute,Raspberry Pi 5 8GB,1,8 GB RAM / active cooler,host image processing and report,650,650,or equivalent x86 laptop for v0.1 bring-up
+vision,OV9281 global-shutter USB camera,2,1280x800 mono / 3.3 mm M12 lens,stereo pair,450,900,verify UVC support and lens/FOV; buy triggered variant for v0.2
+control,ESP32-S3-DevKitC-1,1,ESP32-S3 dev board,step/dir control / limit / IMU / trigger,60,60,carrier or perfboard; not safety-rated
+drive,TMC2209 stepper driver module,2,"UART/standalone, >=1.2 A RMS",NEMA17 current control,25,50,set current limit before connecting motors
+drive,NEMA17 stepper motor,2,42x42x40 mm / 1.8 deg,pan and tilt,75,150,direct drive in v0.1; verify torque/backlash
+sensor,BNO085 9-DoF IMU,1,I2C breakout,bar orientation / tilt logging,120,120,calibrate and validate; not a metrology datum
+mechanical,608ZZ bearing,4,8x22x7 mm,yaw support and tilt cradle,8,32,press fit or retaining compound
+mechanical,8 mm shaft,2,length >=150 mm / ground steel,yaw and tilt axes,15,30,measure straightness/runout
+power,12 V 8 A DC PSU,1,96 W / fused,base power,110,110,bench supply with current limit during bring-up
+power,5 V 5 A buck converter,1,>=25 W,Pi 5 power,45,45,isolate/verify before connecting Pi
+power,LED bar 12 V,2,5 W,illumination,35,70,PWM via MOSFET; polarizer optional
+power,MOSFET LED driver module,1,logic-level / flyback diode,LED PWM,20,20,or discrete MOSFET + gate resistor
+power,E-stop NC switch + aux contact,1,red mushroom / 22 mm,hardware motor-rail cut + ESP32 sense,45,45,hardware safety; not firmware-only
+control,limit switch,2,NO/NC microswitch,homing/soft limit,10,20,debounce and test direction
+power,fuse holder + 10 A fuse,1,blade or glass,fault protection,20,20,plus reverse-polarity protection
+compute,powered USB 3 hub,1,>=4 ports,if cameras exceed Pi USB budget,80,80,optional depending on camera current
+mechanical,3D printed parts (PETG),1,"base? see notes; brackets, bar, camera plates, tray",structure,250,250,base plate preferably 6061 aluminum for stability
+mechanical,base plate 160x160x8 aluminum,1,6061-T6,rigid base,100,100,CNC or waterjet; 3D print prototype acceptable
+target,target plate 600x400x6,1,printed or laser-cut plate,target fiducials,180,180,acrylic/printed; include scale bar
+target,printed ArUco markers,1,DICT_4X4_50 / 60 mm,6 markers + spares,50,50,print at 100%; verify 60 mm
+assembly,fasteners/wires/connectors,1,M2.5/M3/M4 / JST / ferrules,assembly,150,150,use locking compound where appropriate
+assembly,tripod,1,>=3 kg payload,stand,150,150,or bench clamp
+miscellaneous,consumables/contingency,1,heat-shrink / tape / spare,assembly,100,100,allow 15% contingency
